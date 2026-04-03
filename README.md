@@ -1,7 +1,3 @@
---- snake_game.html (原始)
-
-
-+++ snake_game.html (修改后)
 <!DOCTYPE html>
 <html lang="en">
 <head>
